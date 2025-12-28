@@ -7,4 +7,4 @@ dev分支新增：学习Git分支的使用方法。
 
 这里是dev分支的内容。
 
-master修改
+以master修改为准
